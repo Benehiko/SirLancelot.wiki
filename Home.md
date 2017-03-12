@@ -7,8 +7,8 @@ Sir Lancelot has some cool functionality at the moment, although it has only bee
 
 Some basic functionality:
 - [[Translate|Translate]]
-- Dictionary
-- Marco Protection
-- Eggs
+- [[Dictionary|Dictionary]]
+- [[Marco Protection|Protection]]
+- [[Eggs|Eggs]]
 
 
